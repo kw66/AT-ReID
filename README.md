@@ -54,6 +54,8 @@ Please send a signed [Dataset Release Agreement](./AT-USTC%20Dataset%20Release%2
 
 | 学校／单位 | 申请人 |
 | --- | --- |
+| 中国科学技术大学 | 王\*\* |
+| 江苏理工学院 | 虞\*\* |
 | 国油科技大学（马来西亚） | Haque\*\* |
 | 浙江工商大学 | 司\*\* |
 | 华中科技大学 | 邓\*\* |
@@ -76,6 +78,7 @@ Please send a signed [Dataset Release Agreement](./AT-USTC%20Dataset%20Release%2
 | 南昌大学 | 张\*\* |
 | 吉林大学 | 梁\*\* |
 | 清华大学 | 李\*\* |
+| 中国科学技术大学 | Wajahat\*\* |
 | 大连海事大学 | 唐\*\* |
 | 同济大学 | 杨\*\* |
 | 重庆交通大学 | 官\*\* |
@@ -84,7 +87,7 @@ Please send a signed [Dataset Release Agreement](./AT-USTC%20Dataset%20Release%2
 | 浙江师范大学 | 吴\*\* |
 | 西北工业大学 | 周\*\* |
 | 电子科技大学 | 尹\*\* |
-| Beijing Multi-Dimensional Vision Technology Co., Ltd. | 朴\*\* |
+| 北京多维视通技术有限公司 | 朴\*\* |
 | 安徽大学 | 章\*\* |
 | 北京工业大学 | 杨\*\* |
 | 福州大学 | 杨\*\* |
