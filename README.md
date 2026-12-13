@@ -55,6 +55,8 @@ Please send a signed [Dataset Release Agreement](./AT-USTC%20Dataset%20Release%2
 | 学校／单位 | 申请人 |
 | --- | --- |
 | 中国科学技术大学 | 王\*\* |
+| 江西财经大学 | 毛\*\* |
+| 南开大学 | 胡\*\* |
 | 江苏理工学院 | 虞\*\* |
 | 国油科技大学（马来西亚） | Haque\*\* |
 | 浙江工商大学 | 司\*\* |
